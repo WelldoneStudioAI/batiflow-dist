@@ -4,11 +4,11 @@
         <title>BatiFlow</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 27 Oct 2026 10:09:03 -0400</pubDate>
-            <sparkle:version>49</sparkle:version>
+            <pubDate>Tue, 10 Nov 2026 13:11:07 -0500</pubDate>
+            <sparkle:version>51</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/WelldoneStudioAI/batiflow-dist/releases/download/mac-v1.0b49/BatiFlow-1.0b49.dmg" length="524047183" type="application/octet-stream" sparkle:edSignature="YuhBreubm+pHEagdD4En69Q6m60hzKz756Avf3Xo5kIrZvZq/oicBRoEJOw4iI5QWHf5WnkrPIm7GqrtnuSHCQ=="/>
+            <enclosure url="https://github.com/WelldoneStudioAI/batiflow-dist/releases/download/mac-v1.0b51/BatiFlow-1.0b51.dmg" length="529500784" type="application/octet-stream" sparkle:edSignature="dEz2wJowaUVxLPauiSXL3k7k38APthBapu7apf1gfqj0oyGj//kJVQk5ttphkSCiqRxTaDuZYn2c3WDOAF56Bw=="/>
         </item>
     </channel>
 </rss>
